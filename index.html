@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ezra Vitto, architect and BIM coordinator</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Source+Code+Pro:wght@200;400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--cream:#f6efdf;--coral:#ff6b57;--blue:#2f5bff;--red:#f0431f;--green:#3fbf6f;--yellow:#ffd23f;--pink:#ff9ccb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:200 1rem/1.7 "Source Code Pro",monospace;letter-spacing:.04em}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 5vw}
+.sig{font:700 2rem/1 Caveat,cursive;color:var(--coral);letter-spacing:0;text-decoration:none}
+nav{display:flex;gap:2rem;font-weight:400;font-size:.8rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:2px solid var(--ink);padding:.5rem 1.1rem;font-weight:400;text-decoration:none}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:.95;letter-spacing:-.02em}
+.hero{position:relative;min-height:70vh;display:grid;place-content:center;text-align:center;padding:4rem 5vw}
+h1{font-size:clamp(3rem,10vw,7rem)}
+.px{position:absolute;width:22px;height:22px;border:2px solid var(--ink);box-shadow:22px 22px 0 -2px var(--c2),22px 22px 0 0 var(--ink);background:var(--c)}
+.intro{max-width:52rem;margin:0 auto;padding:2rem 5vw 6rem;font-size:1.2rem;text-align:center}
+.work,.play{padding:6rem 5vw}
+h2{font-size:clamp(2.75rem,7vw,4.5rem);text-align:center;margin-bottom:1rem}
+.lead{text-align:center;max-width:38rem;margin:0 auto 3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:2rem;max-width:68rem;margin:0 auto}
+.card{border:2px solid var(--ink);background:var(--c);padding:.75rem;color:var(--ink)}
+.shot{aspect-ratio:4/3;background:#e6dfcf;border:2px solid var(--ink);display:grid;place-content:center;font-size:.8rem}
+h3{font-size:1.8rem;margin:1rem 0 .25rem}
+.card p{font-weight:400;font-size:.85rem}
+.play{background:var(--red);border-block:2px solid var(--ink)}
+.play h2{color:#fff}.play .lead{font-weight:400}
+footer{text-align:center;padding:5rem 5vw}
+footer h2{margin-bottom:2rem}
+@media(max-width:600px){nav{order:3;width:100%;justify-content:center}.px{transform:scale(.7)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="sig" href="#top">Ezra Vitto</a>
+  <nav><a href="#professional">Professional</a><a href="#personal">Personal</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="https://ph.linkedin.com/in/ezravitto" target="_blank" rel="noopener">LinkedIn</a>
+</header>
+<main id="top">
+  <section class="hero">
+    <i class="px" aria-hidden="true" style="--c:var(--green);--c2:var(--yellow);top:8%;left:6%"></i>
+    <i class="px" aria-hidden="true" style="--c:var(--pink);--c2:var(--blue);top:14%;right:9%"></i>
+    <i class="px" aria-hidden="true" style="--c:var(--yellow);--c2:var(--red);bottom:10%;left:11%"></i>
+    <i class="px" aria-hidden="true" style="--c:#fff;--c2:var(--green);bottom:14%;right:7%"></i>
+    <h1>I build spaces<br>and imagine worlds</h1>
+  </section>
+  <p class="intro">Hi, I’m <span class="sig">Ezra</span>, an architect and BIM coordinator. Outside work, I make illustrations, animations and games.</p>
+
+  <section class="work" id="professional">
+    <h2>Professional work</h2>
+    <p class="lead">Architecture and BIM coordination.</p>
+    <div class="grid">
+      <article class="card" style="--c:var(--blue)"><div class="shot">Add project image</div><h3 style="color:#fff">Architecture project</h3><p style="color:#fff">[Location, year, your role]</p></article>
+      <article class="card" style="--c:var(--yellow)"><div class="shot">Add model view</div><h3>BIM coordination</h3><p>[Project, tools, what you solved]</p></article>
+      <article class="card" style="--c:var(--green)"><div class="shot">Add drawing set</div><h3>Documentation</h3><p>[Project, scope, your contribution]</p></article>
+    </div>
+  </section>
+
+  <section class="play" id="personal">
+    <h2>Personal work</h2>
+    <p class="lead">The things I make because I love making them.</p>
+    <div class="grid">
+      <article class="card" style="--c:var(--pink)"><div class="shot">Add artwork</div><h3>Illustrations</h3><p>[Series name, medium]</p></article>
+      <article class="card" style="--c:var(--yellow)"><div class="shot">Add GIF or video</div><h3>Animations</h3><p>[Title, software]</p></article>
+      <article class="card" style="--c:#fff"><div class="shot">Add screenshot</div><h3>Game dev</h3><p>[Game title, engine, play link]</p></article>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <h2>Let’s make something</h2>
+  <a class="btn" href="https://ph.linkedin.com/in/ezravitto" target="_blank" rel="noopener">Message me on LinkedIn</a>
+</footer>
+</body>
+</html>
